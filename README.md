@@ -1,5 +1,11 @@
 # MusicGen
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="musicgen — A pocket generative composer — an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples." width="100%">
+</p>
+<!-- visual:end -->
+
 **A pocket generative composer.** One tap makes a finished-sounding track — harmony, melody, drums, mix and master — from six presets and a 12-character seed. No accounts, no server, no samples. It runs entirely in your browser, offline, in a light or dark studio.
 
 [![tests](https://github.com/drsamonline/musicgen/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/musicgen/actions/workflows/test.yml)
