@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="musicgen — A pocket generative composer — an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples." width="100%">
+  <img src="assets/readme/card.svg" alt="musicgen: A pocket generative composer - an offline-first PWA that writes, synthesises, masters and exports music in the browser, with no server and no samples." width="100%">
 </p>
 <!-- visual:end -->
 
