@@ -125,6 +125,12 @@ npm run audit         # axe + app checks, light and dark
 npm run build         # assemble _site/ exactly as GitHub Pages publishes it
 ```
 
+`node test-node.js` runs all 1 suites in one go and prints the total, which is the number this section states:
+
+```
+0 passed, 0 failed
+```
+
 The suite asserts, rather than claims:
 
 - determinism — the composer run 100× on the same seed, diffed
